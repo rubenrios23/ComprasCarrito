@@ -1,0 +1,13 @@
+﻿@model ComprasCarrito.Models.Producto
+
+<h2>¿Estás seguro de eliminar este producto?</h2>
+<div>
+    <p><strong>Nombre:</strong> @Model.Nombre</p>
+    <p><strong>Precio:</strong> @Model.Precio</p>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Sí, eliminar</button> |
+    <a asp-action="Index">Cancelar</a>
+</form>
